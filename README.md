@@ -23,6 +23,10 @@ This is **documentation of the format**, not a copy of the file itself — a Min
 - [`operating-mode-schedule.md`](operating-mode-schedule.md) — API for reading/writing the calendar of operating-mode schedule entries.
 - [`pms-access-api.md`](pms-access-api.md) — the separate PMS & Access API (hotel/hospitality integration: reservations, room access codes, door opening) — an OpenAPI 3.0.3 spec, not part of the Miniserver WebSocket protocol above.
 
+## Loxone Config / LoxPLAN programming
+
+- [`loxplan-function-blocks.md`](loxplan-function-blocks.md) — a different layer from everything else here: not the Miniserver's runtime API, but the internal visual PLC-style programming environment inside the Loxone Config desktop app, reconstructed by reading 19 of Loxone's own official sample project files (`.Loxone`/`.LoxPLAN` XML, ~2014 vintage — not officially documented anywhere). Catalogs ~60-70 function block types with real usage patterns (alarms, blinds, heating, KNX/EIB, AV macros, multi-Miniserver links, etc.). Flagged unofficial/dated for the same reason as `community/` below.
+
 ## Control type index
 
 <details>
