@@ -2,14 +2,6 @@
 
 Models a sequential controller that activates one of a set of configured named sequences.
 
-## Quick Reference
-
-| Field | Section | Summary |
-|---|---|---|
-| sequences | Details | JSON array containing sequence objects. |
-| activeSequence | States | id of the currently active sequence |
-| triggerSequence/{sequenceId} | Commands | activates the sequence with the provided id. |
-
 ## Covered Config Items
 
 - Sequential Controller

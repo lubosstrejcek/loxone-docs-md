@@ -1,6 +1,6 @@
-# Loxone Protocol Documentation
+# Loxone Protocol Documentation (unofficial)
 
-Official Loxone documentation (Miniserver firmware v17.0, current as of 2026-07-15), converted from PDF to markdown for fast reference by AI coding agents working on this project. Source PDFs came from loxone.com/kb and the user's Downloads folder; the originals are not kept in this repo.
+An independent, unofficial markdown conversion of Loxone's publicly available Miniserver PDF manuals (firmware v17.0), made for fast reference by AI coding agents and humans alike. **This is not published, reviewed, or endorsed by Loxone** — it's a personal conversion of their public documentation, kept as close to the source wording as possible (see "Notes on this conversion" below). For anything load-bearing, cross-check against Loxone's own PDFs or a live Miniserver.
 
 Each file is self-contained — you should be able to open just the one file you need without reading the rest of this index first.
 
@@ -26,9 +26,80 @@ This is **documentation of the format**, not a copy of the file itself — a Min
 ## Control type index
 
 <details>
-<summary>All 72 control types (click to expand)</summary>
+<summary>All 72 files (click to expand)</summary>
 
-AalEmergency, AalSmartAlarm, ACControl, Alarm, AlarmClock, AlarmChain, Application, AudioZone, AudioZoneV2, CarCharger, Central Objects (CentralAlarm/CentralAudioZone/CentralGate/CentralJalousie/CentralLightController/CentralWindow/CentralPresence), ClimateController, ClimateControllerUS, ColorPicker, ColorPickerV2, Daytimer, Dimmer, EnergyFlowMonitor, EnergyManager, EnergyManager2, Fronius, Gate, Heatmixer, Hourcounter, InfoOnlyAnalog, InfoOnlyDigital, InfoOnlyText, Intelligent Room Controller, Intelligent Room Controller v2, Intercom, IntercomV2, Irrigation, Jalousie, LightController, LightControllerV2, LightsceneRGB, LoadManager, MailBox, Meter, MsShortcut, NFC Code Touch, PoolController, PowerUnit, PresenceDetector, PulseAt, Pushbutton, PVProductionForecast, Radio, Remote, Sauna, Sequential, Slider, SmokeAlarm, SolarPumpController, SpotPriceOptimizer, StatusMonitor, SteakThermo, Switch, SystemScheme, TextInput, TextState, TimedSwitch, Tracker, UpDownLeftRight analog, UpDownLeftRight digital, ValueSelector, Ventilation, Wallbox2, WallboxManager, Webpage, Window, WindowMonitor
+- [`aalemergency.md`](structure-file/controls/aalemergency.md)
+- [`aalsmartalarm.md`](structure-file/controls/aalsmartalarm.md)
+- [`accontrol.md`](structure-file/controls/accontrol.md)
+- [`alarm.md`](structure-file/controls/alarm.md)
+- [`alarmclock.md`](structure-file/controls/alarmclock.md)
+- [`alarmchain.md`](structure-file/controls/alarmchain.md)
+- [`application.md`](structure-file/controls/application.md)
+- [`audiozone.md`](structure-file/controls/audiozone.md)
+- [`audiozonev2.md`](structure-file/controls/audiozonev2.md)
+- [`carcharger.md`](structure-file/controls/carcharger.md)
+- [`central-objects.md`](structure-file/controls/central-objects.md)
+- [`climatecontroller.md`](structure-file/controls/climatecontroller.md)
+- [`climatecontrollerus.md`](structure-file/controls/climatecontrollerus.md)
+- [`colorpicker.md`](structure-file/controls/colorpicker.md)
+- [`colorpickerv2.md`](structure-file/controls/colorpickerv2.md)
+- [`daytimer.md`](structure-file/controls/daytimer.md)
+- [`dimmer.md`](structure-file/controls/dimmer.md)
+- [`energyflowmonitor.md`](structure-file/controls/energyflowmonitor.md)
+- [`energymanager.md`](structure-file/controls/energymanager.md)
+- [`energymanager2.md`](structure-file/controls/energymanager2.md)
+- [`fronius.md`](structure-file/controls/fronius.md)
+- [`gate.md`](structure-file/controls/gate.md)
+- [`heatmixer.md`](structure-file/controls/heatmixer.md)
+- [`hourcounter.md`](structure-file/controls/hourcounter.md)
+- [`infoonlyanalog.md`](structure-file/controls/infoonlyanalog.md)
+- [`infoonlydigital.md`](structure-file/controls/infoonlydigital.md)
+- [`infoonlytext.md`](structure-file/controls/infoonlytext.md)
+- [`intelligent-room-controller-v2.md`](structure-file/controls/intelligent-room-controller-v2.md)
+- [`intelligent-room-controller.md`](structure-file/controls/intelligent-room-controller.md)
+- [`intercom.md`](structure-file/controls/intercom.md)
+- [`intercomv2.md`](structure-file/controls/intercomv2.md)
+- [`irrigation.md`](structure-file/controls/irrigation.md)
+- [`jalousie.md`](structure-file/controls/jalousie.md)
+- [`lightcontroller.md`](structure-file/controls/lightcontroller.md)
+- [`lightcontrollerv2.md`](structure-file/controls/lightcontrollerv2.md)
+- [`lightscenergb.md`](structure-file/controls/lightscenergb.md)
+- [`loadmanager.md`](structure-file/controls/loadmanager.md)
+- [`mailbox.md`](structure-file/controls/mailbox.md)
+- [`meter.md`](structure-file/controls/meter.md)
+- [`msshortcut.md`](structure-file/controls/msshortcut.md)
+- [`nfc-code-touch.md`](structure-file/controls/nfc-code-touch.md)
+- [`poolcontroller.md`](structure-file/controls/poolcontroller.md)
+- [`powerunit.md`](structure-file/controls/powerunit.md)
+- [`presencedetector.md`](structure-file/controls/presencedetector.md)
+- [`pulseat.md`](structure-file/controls/pulseat.md)
+- [`pushbutton.md`](structure-file/controls/pushbutton.md)
+- [`pvproductionforecast.md`](structure-file/controls/pvproductionforecast.md)
+- [`radio.md`](structure-file/controls/radio.md)
+- [`remote.md`](structure-file/controls/remote.md)
+- [`sauna.md`](structure-file/controls/sauna.md)
+- [`sequential.md`](structure-file/controls/sequential.md)
+- [`slider.md`](structure-file/controls/slider.md)
+- [`smokealarm.md`](structure-file/controls/smokealarm.md)
+- [`solarpumpcontroller.md`](structure-file/controls/solarpumpcontroller.md)
+- [`spotpriceoptimizer.md`](structure-file/controls/spotpriceoptimizer.md)
+- [`statusmonitor.md`](structure-file/controls/statusmonitor.md)
+- [`steakthermo.md`](structure-file/controls/steakthermo.md)
+- [`switch.md`](structure-file/controls/switch.md)
+- [`systemscheme.md`](structure-file/controls/systemscheme.md)
+- [`textinput.md`](structure-file/controls/textinput.md)
+- [`textstate.md`](structure-file/controls/textstate.md)
+- [`timedswitch.md`](structure-file/controls/timedswitch.md)
+- [`tracker.md`](structure-file/controls/tracker.md)
+- [`updownleftright-analog.md`](structure-file/controls/updownleftright-analog.md)
+- [`updownleftright-digital.md`](structure-file/controls/updownleftright-digital.md)
+- [`valueselector.md`](structure-file/controls/valueselector.md)
+- [`ventilation.md`](structure-file/controls/ventilation.md)
+- [`wallbox2.md`](structure-file/controls/wallbox2.md)
+- [`wallboxmanager.md`](structure-file/controls/wallboxmanager.md)
+- [`webpage.md`](structure-file/controls/webpage.md)
+- [`window.md`](structure-file/controls/window.md)
+- [`windowmonitor.md`](structure-file/controls/windowmonitor.md)
 
 </details>
 
@@ -44,3 +115,4 @@ AalEmergency, AalSmartAlarm, ACControl, Alarm, AlarmClock, AlarmChain, Applicati
 - Converted from PDF via `pdftotext -layout` + a Python cleanup pass, then reviewed by AI agents against the raw extracted text for accuracy (field names and command syntax were prioritized over prose polish).
 - A handful of typos/inconsistencies that exist in Loxone's *own* source PDFs were deliberately preserved rather than silently "corrected" (e.g. `StatusMonitor`'s `numDef` vs. `numCdef`, `Ventilation`'s `hasIndorHumidity`, `Fronius`'s non-sequential bitmask values) — these are flagged inline in their respective files. Treat any such flag as "verify against a live Miniserver before relying on it," not as a conversion error.
 - `structure-file/controls/wallbox2.md` and `wallboxmanager.md` got extra scrutiny since this project's own code integrates with a Loxone 11kW Wallbox — every field was cross-checked against the raw source.
+- The **Quick Reference** table is generated independently from the raw PDF text as a cross-check, but is skipped on the handful of control types with 3 or fewer total fields (e.g. `heatmixer.md`) — for those, the table would just repeat the full section below it verbatim, so it's omitted rather than shown twice.

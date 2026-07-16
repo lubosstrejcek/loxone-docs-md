@@ -2,14 +2,6 @@
 
 Control type that aggregates the open/closed/tilted/locked state of a group of windows and doors.
 
-## Quick Reference
-
-| Field | Section | Summary |
-|---|---|---|
-| windows | Details | An array of objects containing information on a window or a door monitored |
-| windowStates | States | Will return a string containing the states of each of the windows and doors |
-| numOpen, numClosed, numTilted, numOffline, numLocked, numUnlocked | States | The number of windows & doors in the corresponding states. |
-
 ## Covered Config Items
 
 - Window- and Door Monitor
