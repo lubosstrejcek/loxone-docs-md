@@ -120,3 +120,7 @@ This is **documentation of the format**, not a copy of the file itself — a Min
 - A handful of typos/inconsistencies that exist in Loxone's *own* source PDFs were deliberately preserved rather than silently "corrected" (e.g. `StatusMonitor`'s `numDef` vs. `numCdef`, `Ventilation`'s `hasIndorHumidity`, `Fronius`'s non-sequential bitmask values) — these are flagged inline in their respective files. Treat any such flag as "verify against a live Miniserver before relying on it," not as a conversion error.
 - `structure-file/controls/wallbox2.md` and `wallboxmanager.md` got extra scrutiny since this project's own code integrates with a Loxone 11kW Wallbox — every field was cross-checked against the raw source.
 - The **Quick Reference** table is generated independently from the raw PDF text as a cross-check, but is skipped on the handful of control types with 3 or fewer total fields (e.g. `heatmixer.md`) — for those, the table would just repeat the full section below it verbatim, so it's omitted rather than shown twice.
+
+## Support
+
+If these docs save you time, you can support the work with a coffee: [buymeacoffee.com/lubosstrejcek](https://buymeacoffee.com/lubosstrejcek).
